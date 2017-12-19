@@ -10,7 +10,7 @@ Please read all the following points and share it with your parents.
 
 तसेच तुझ्या pappani shivaji kaka (वजन काटे वाले) आहेत त्यांना reason हा "तिने काही प्रश्न विचारले होते तर Nilesh ने तिच्या प्रश्नानची 
 उत्तरे दिलेली नाहीत, आई वडिलांच्या प्रश्नावर काही बोललेला नसेल" असे त्यांना सांगितले होते.
-हि गोष्ट त्या kakani (वजन काटे वाले) आम्हाला सांगितली तेही माझ्या समोर  (please you can confirm this with your parents).
+हि गोष्ट त्या kakani (वजन काटे वाले) आम्हाला सांगितली तेही माझ्या समोर  (please confirm this with your parents).
 
 आणि मी त्या वेळी खरोखरच तसे वागलो होतो.
 
