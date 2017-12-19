@@ -1,4 +1,4 @@
-Thanks for simple and clear reply.
+Thanks for short and clear reply.
 That's what I was expecting from my 1st msg thread.
 One to one communication is always good (I know I had also done mistake in my communication on that day).
 Please read all the following points and share it with your parents.
